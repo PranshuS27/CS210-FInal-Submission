@@ -1,0 +1,8 @@
+pandas
+streamlit
+scikit-learn
+seaborn
+matplotlib
+plotly
+shap
+xgboost
