@@ -1,0 +1,483 @@
+municipality_norm,county_norm,matched_municipality_norm,matched_county_norm,method,score
+toms river,ocean,toms river,ocean,composite_exact,1.0
+woodbridge,middlesex,woodbridge,middlesex,composite_exact,1.0
+bridgewater,somerset,bridgewater,somerset,composite_exact,1.0
+westampton,burlington,westampton,burlington,composite_exact,1.0
+mantoloking,ocean,mantoloking,ocean,composite_exact,1.0
+stafford,ocean,stafford,ocean,composite_exact,1.0
+lawrence,mercer,lawrence,mercer,composite_exact,1.0
+north brunswick,middlesex,north brunswick,middlesex,composite_exact,1.0
+wayne,passaic,wayne,passaic,composite_exact,1.0
+carneys point,salem,carneys point,salem,composite_exact,1.0
+somerville,somerset,somerville,somerset,composite_exact,1.0
+east brunswick,middlesex,east brunswick,middlesex,composite_exact,1.0
+vineland,cumberland,vineland,cumberland,composite_exact,1.0
+woodcliff lake,bergen,woodcliff lake,bergen,composite_exact,1.0
+edgewater park,burlington,edgewater park,burlington,composite_exact,1.0
+bethlehem,hunterdon,bethlehem,hunterdon,composite_exact,1.0
+west deptford,gloucester,west deptford,gloucester,composite_exact,1.0
+trenton,mercer,trenton,mercer,composite_exact,1.0
+englewood cliffs bo,bergen,englewood cliffs,bergen,fuzzy_municipality,0.8276190476190476
+tinton falls,monmouth,tinton falls,monmouth,composite_exact,1.0
+manalapan,monmouth,manalapan,monmouth,composite_exact,1.0
+newark,essex,newark,essex,composite_exact,1.0
+jackson,ocean,jackson,ocean,composite_exact,1.0
+union,union,union,union,composite_exact,1.0
+parsippany troy hil,morris,parsippany troy hills,morris,fuzzy_municipality,0.7925
+monroe,gloucester,monroe,gloucester,composite_exact,1.0
+caldwell,essex,caldwell,essex,composite_exact,1.0
+jamesburg,middlesex,jamesburg,middlesex,composite_exact,1.0
+hamilton,mercer,hamilton,mercer,composite_exact,1.0
+alloway,salem,alloway,salem,composite_exact,1.0
+manchester,ocean,manchester,ocean,composite_exact,1.0
+north hanover,burlington,north hanover,burlington,composite_exact,1.0
+warren,somerset,warren,somerset,composite_exact,1.0
+camden,camden,camden,camden,composite_exact,1.0
+kearny,hudson,kearny,hudson,composite_exact,1.0
+burlington,burlington,burlington,burlington,composite_exact,1.0
+riverdale,morris,riverdale,morris,composite_exact,1.0
+sayreville,middlesex,sayreville,middlesex,composite_exact,1.0
+maple shade,burlington,maple shade,burlington,composite_exact,1.0
+east greenwich,gloucester,east greenwich,gloucester,composite_exact,1.0
+franklin,somerset,franklin,somerset,composite_exact,1.0
+berkeley,ocean,berkeley,ocean,composite_exact,1.0
+elizabeth,union,elizabeth,union,composite_exact,1.0
+lodi,bergen,lodi,bergen,composite_exact,1.0
+haledon,passaic,haledon,passaic,composite_exact,1.0
+andover,sussex,andover,sussex,composite_exact,1.0
+absecon,atlantic,absecon,atlantic,composite_exact,1.0
+millville,cumberland,millville,cumberland,composite_exact,1.0
+atlantic,atlantic,atlantic,atlantic,composite_exact,1.0
+pohatcong,warren,pohatcong,warren,composite_exact,1.0
+harrison,hudson,harrison,hudson,composite_exact,1.0
+gloucester,camden,gloucester,camden,composite_exact,1.0
+upper freehold,monmouth,upper freehold,monmouth,composite_exact,1.0
+lopatcong,warren,lopatcong,warren,composite_exact,1.0
+clifton,passaic,clifton,passaic,composite_exact,1.0
+bayonne,hudson,bayonne,hudson,composite_exact,1.0
+lakewood,ocean,lakewood,ocean,composite_exact,1.0
+middletown,monmouth,middletown,monmouth,composite_exact,1.0
+winslow,camden,winslow,camden,composite_exact,1.0
+mount laurel,burlington,mount laurel,burlington,composite_exact,1.0
+hardwick,warren,hardwick,warren,composite_exact,1.0
+middle,cape may,middle,cape may,composite_exact,1.0
+frelinghuysen,warren,frelinghuysen,warren,composite_exact,1.0
+paterson,passaic,paterson,passaic,composite_exact,1.0
+pennsville,salem,pennsville,salem,composite_exact,1.0
+upper pittsgrove tw,salem,upper pittsgrove,salem,fuzzy_municipality,0.8276190476190476
+roxbury,morris,roxbury,morris,composite_exact,1.0
+buena vista,atlantic,buena vista,atlantic,composite_exact,1.0
+saddle brook,bergen,saddle brook,bergen,composite_exact,1.0
+holmdel,monmouth,holmdel,monmouth,composite_exact,1.0
+bellmawr,camden,bellmawr,camden,composite_exact,1.0
+irvington,essex,irvington,essex,composite_exact,1.0
+bloomfield,essex,bloomfield,essex,composite_exact,1.0
+north plainfield bo,somerset,north plainfield,somerset,fuzzy_municipality,0.8276190476190476
+berlin,camden,berlin,camden,composite_exact,1.0
+aberdeen,monmouth,aberdeen,monmouth,composite_exact,1.0
+bridgeton,cumberland,bridgeton,cumberland,composite_exact,1.0
+scotch plains,union,scotch plains,union,composite_exact,1.0
+washington,burlington,washington,burlington,composite_exact,1.0
+south brunswick,middlesex,south brunswick,middlesex,composite_exact,1.0
+west windsor,mercer,west windsor,mercer,composite_exact,1.0
+southampton,burlington,southampton,burlington,composite_exact,1.0
+ridgefield,bergen,ridgefield,bergen,composite_exact,1.0
+upper deerfield,cumberland,upper deerfield,cumberland,composite_exact,1.0
+logan,gloucester,logan,gloucester,composite_exact,1.0
+stanhope,sussex,stanhope,sussex,composite_exact,1.0
+florence,burlington,florence,burlington,composite_exact,1.0
+ringwood,passaic,ringwood,passaic,composite_exact,1.0
+old bridge,middlesex,old bridge,middlesex,composite_exact,1.0
+millburn,essex,millburn,essex,composite_exact,1.0
+east windsor,mercer,east windsor,mercer,composite_exact,1.0
+hawthorne,passaic,hawthorne,passaic,composite_exact,1.0
+fairfield,essex,fairfield,essex,composite_exact,1.0
+brick,ocean,brick,ocean,composite_exact,1.0
+sparta,sussex,sparta,sussex,composite_exact,1.0
+cinnaminson,burlington,cinnaminson,burlington,composite_exact,1.0
+kingwood,hunterdon,kingwood,hunterdon,composite_exact,1.0
+mansfield,burlington,mansfield,burlington,composite_exact,1.0
+cranbury,middlesex,cranbury,middlesex,composite_exact,1.0
+carteret,middlesex,carteret,middlesex,composite_exact,1.0
+lacey,ocean,lacey,ocean,composite_exact,1.0
+montville,morris,montville,morris,composite_exact,1.0
+bordentown,burlington,bordentown,burlington,composite_exact,1.0
+wantage,sussex,wantage,sussex,composite_exact,1.0
+weehawken,hudson,weehawken,hudson,composite_exact,1.0
+oakland,bergen,oakland,bergen,composite_exact,1.0
+beverly,burlington,beverly,burlington,composite_exact,1.0
+clinton,hunterdon,clinton,hunterdon,composite_exact,1.0
+pleasantville,atlantic,pleasantville,atlantic,composite_exact,1.0
+ridgefield park,bergen,ridgefield park,bergen,composite_exact,1.0
+jersey,hudson,jersey,hudson,composite_exact,1.0
+galloway,atlantic,galloway,atlantic,composite_exact,1.0
+robbinsville,mercer,robbinsville,mercer,composite_exact,1.0
+perth amboy,middlesex,perth amboy,middlesex,composite_exact,1.0
+long branch,monmouth,long branch,monmouth,composite_exact,1.0
+vernon,sussex,vernon,sussex,composite_exact,1.0
+hackensack,bergen,hackensack,bergen,composite_exact,1.0
+egg harbor,atlantic,egg harbor,atlantic,composite_exact,1.0
+cherry hill,camden,cherry hill,camden,composite_exact,1.0
+mahwah,bergen,mahwah,bergen,composite_exact,1.0
+kinnelon,morris,kinnelon,morris,composite_exact,1.0
+maurice river,cumberland,maurice river,cumberland,composite_exact,1.0
+west orange,essex,west orange,essex,composite_exact,1.0
+plainfield,union,plainfield,union,composite_exact,1.0
+piscataway,middlesex,piscataway,middlesex,composite_exact,1.0
+dunellen,middlesex,dunellen,middlesex,composite_exact,1.0
+red bank,monmouth,red bank,monmouth,composite_exact,1.0
+fort lee,bergen,fort lee,bergen,composite_exact,1.0
+edison,middlesex,edison,middlesex,composite_exact,1.0
+port republic,atlantic,port republic,atlantic,composite_exact,1.0
+lambertville,hunterdon,lambertville,hunterdon,composite_exact,1.0
+hillsborough,somerset,hillsborough,somerset,composite_exact,1.0
+hazlet,monmouth,hazlet,monmouth,composite_exact,1.0
+hopewell,mercer,hopewell,mercer,composite_exact,1.0
+alpine,bergen,alpine,bergen,composite_exact,1.0
+peapack gladstone b,somerset,peapack and gladstone,somerset,fuzzy_municipality,0.7275
+oldmans,salem,oldmans,salem,composite_exact,1.0
+pittsgrove,salem,pittsgrove,salem,composite_exact,1.0
+shamong,burlington,shamong,burlington,composite_exact,1.0
+bedminster,somerset,bedminster,somerset,composite_exact,1.0
+orange,essex,of orange,essex,fuzzy_municipality,0.6950000000000001
+wall,monmouth,wall,monmouth,composite_exact,1.0
+mullica,atlantic,mullica,atlantic,composite_exact,1.0
+montague,sussex,montague,sussex,composite_exact,1.0
+rahway,union,rahway,union,composite_exact,1.0
+marlboro,monmouth,marlboro,monmouth,composite_exact,1.0
+elk,gloucester,elk,gloucester,composite_exact,1.0
+roselle,union,roselle,union,composite_exact,1.0
+ventnor,atlantic,ventnor,atlantic,composite_exact,1.0
+south harrison,gloucester,south harrison,gloucester,composite_exact,1.0
+east orange,essex,east orange,essex,composite_exact,1.0
+millstone,monmouth,millstone,monmouth,composite_exact,1.0
+harding,morris,harding,morris,composite_exact,1.0
+upper,cape may,upper,cape may,composite_exact,1.0
+ramsey,bergen,ramsey,bergen,composite_exact,1.0
+pennsauken,camden,pennsauken,camden,composite_exact,1.0
+old tappan,bergen,old tappan,bergen,composite_exact,1.0
+howell,monmouth,howell,monmouth,composite_exact,1.0
+commercial,cumberland,commercial,cumberland,composite_exact,1.0
+freehold,monmouth,freehold,monmouth,composite_exact,1.0
+palmyra,burlington,palmyra,burlington,composite_exact,1.0
+rutherford,bergen,rutherford,bergen,composite_exact,1.0
+wanaque,passaic,wanaque,passaic,composite_exact,1.0
+east hanover,morris,east hanover,morris,composite_exact,1.0
+hardyston,sussex,hardyston,sussex,composite_exact,1.0
+morristown,morris,morristown,morris,composite_exact,1.0
+barnegat,ocean,barnegat,ocean,composite_exact,1.0
+mount olive,morris,mount olive,morris,composite_exact,1.0
+colts neck,monmouth,colts neck,monmouth,composite_exact,1.0
+lumberton,burlington,lumberton,burlington,composite_exact,1.0
+westville,gloucester,westville,gloucester,composite_exact,1.0
+hainesport,burlington,hainesport,burlington,composite_exact,1.0
+hope,warren,hope,warren,composite_exact,1.0
+wildwood,cape may,wildwood,cape may,composite_exact,1.0
+linden,union,linden,union,composite_exact,1.0
+rockaway,morris,rockaway,morris,composite_exact,1.0
+folsom,atlantic,folsom,atlantic,composite_exact,1.0
+north bergen,hudson,north bergen,hudson,composite_exact,1.0
+keansburg,monmouth,keansburg,monmouth,composite_exact,1.0
+springfield,burlington,springfield,burlington,composite_exact,1.0
+ridgewood,bergen,ridgewood,bergen,composite_exact,1.0
+lafayette,sussex,lafayette,sussex,composite_exact,1.0
+west new york,hudson,west new york,hudson,composite_exact,1.0
+ewing,mercer,ewing,mercer,composite_exact,1.0
+west milford,passaic,west milford,passaic,composite_exact,1.0
+passaic,passaic,passaic,passaic,composite_exact,1.0
+ocean,monmouth,ocean,monmouth,composite_exact,1.0
+estell manor,atlantic,estell manor,atlantic,composite_exact,1.0
+englewood,bergen,englewood,bergen,composite_exact,1.0
+hillside,union,hillside,union,composite_exact,1.0
+new brunswick,middlesex,new brunswick,middlesex,composite_exact,1.0
+bloomingdale,passaic,bloomingdale,passaic,composite_exact,1.0
+woodland,burlington,woodland,burlington,composite_exact,1.0
+teaneck,bergen,teaneck,bergen,composite_exact,1.0
+glassboro,gloucester,glassboro,gloucester,composite_exact,1.0
+little egg harbor t,ocean,little egg harbor,ocean,fuzzy_municipality,0.8763888888888889
+montgomery,somerset,montgomery,somerset,composite_exact,1.0
+woolwich,gloucester,woolwich,gloucester,composite_exact,1.0
+west amwell,hunterdon,west amwell,hunterdon,composite_exact,1.0
+newton,sussex,newton,sussex,composite_exact,1.0
+westfield,union,westfield,union,composite_exact,1.0
+roseland,essex,roseland,essex,composite_exact,1.0
+deptford,gloucester,deptford,gloucester,composite_exact,1.0
+readington,hunterdon,readington,hunterdon,composite_exact,1.0
+new milford,bergen,new milford,bergen,composite_exact,1.0
+willingboro,burlington,willingboro,burlington,composite_exact,1.0
+point pleasant beac,ocean,point pleasant beach,ocean,fuzzy_municipality,0.8083333333333333
+tewksbury,hunterdon,tewksbury,hunterdon,composite_exact,1.0
+greenwich,warren,greenwich,warren,composite_exact,1.0
+livingston,essex,livingston,essex,composite_exact,1.0
+west caldwell,essex,west caldwell,essex,composite_exact,1.0
+beachwood,ocean,beachwood,ocean,composite_exact,1.0
+jefferson,morris,jefferson,morris,composite_exact,1.0
+closter,bergen,closter,bergen,composite_exact,1.0
+clayton,gloucester,clayton,gloucester,composite_exact,1.0
+manville,somerset,manville,somerset,composite_exact,1.0
+white,warren,white,warren,composite_exact,1.0
+weymouth,atlantic,weymouth,atlantic,composite_exact,1.0
+mine hill,morris,mine hill,morris,composite_exact,1.0
+long hill,morris,long hill,morris,composite_exact,1.0
+lower,cape may,lower,cape may,composite_exact,1.0
+dennis,cape may,dennis,cape may,composite_exact,1.0
+frenchtown,hunterdon,frenchtown,hunterdon,composite_exact,1.0
+mount arlington,morris,mount arlington,morris,composite_exact,1.0
+hammonton,atlantic,hammonton,atlantic,composite_exact,1.0
+carlstadt,bergen,carlstadt,bergen,composite_exact,1.0
+harmony,warren,harmony,warren,composite_exact,1.0
+blairstown,warren,blairstown,warren,composite_exact,1.0
+evesham,burlington,evesham,burlington,composite_exact,1.0
+lawnside,camden,lawnside,camden,composite_exact,1.0
+waterford,camden,waterford,camden,composite_exact,1.0
+voorhees,camden,voorhees,camden,composite_exact,1.0
+pilesgrove,salem,pilesgrove,salem,composite_exact,1.0
+eagleswood,ocean,eagleswood,ocean,composite_exact,1.0
+pemberton,burlington,pemberton,burlington,composite_exact,1.0
+saddle river,bergen,saddle river,bergen,composite_exact,1.0
+fairview,bergen,fairview,bergen,composite_exact,1.0
+cresskill,bergen,cresskill,bergen,composite_exact,1.0
+plainsboro,middlesex,plainsboro,middlesex,composite_exact,1.0
+berkeley heights tw,union,berkeley heights,union,fuzzy_municipality,0.8276190476190476
+stillwater,sussex,stillwater,sussex,composite_exact,1.0
+woodbury,gloucester,woodbury,gloucester,composite_exact,1.0
+river vale,bergen,river vale,bergen,composite_exact,1.0
+bass river,burlington,bass river,burlington,composite_exact,1.0
+stratford,camden,stratford,camden,composite_exact,1.0
+south plainfield bo,middlesex,south plainfield,middlesex,fuzzy_municipality,0.8276190476190476
+tenafly,bergen,tenafly,bergen,composite_exact,1.0
+morris,morris,morris,morris,composite_exact,1.0
+pine hill,camden,pine hill,camden,composite_exact,1.0
+runnemede,camden,runnemede,camden,composite_exact,1.0
+west long branch bo,monmouth,west long branch,monmouth,fuzzy_municipality,0.8567857142857143
+nutley,essex,nutley,essex,composite_exact,1.0
+mount holly,burlington,mount holly,burlington,composite_exact,1.0
+medford,burlington,medford,burlington,composite_exact,1.0
+mountainside,union,mountainside,union,composite_exact,1.0
+chester,morris,chester,morris,composite_exact,1.0
+verona,essex,verona,essex,composite_exact,1.0
+new hanover,burlington,new hanover,burlington,composite_exact,1.0
+east rutherford,bergen,east rutherford,bergen,composite_exact,1.0
+watchung,somerset,watchung,somerset,composite_exact,1.0
+randolph,morris,randolph,morris,composite_exact,1.0
+bound brook,somerset,bound brook,somerset,composite_exact,1.0
+palisades park,bergen,palisades park,bergen,composite_exact,1.0
+north arlington,bergen,north arlington,bergen,composite_exact,1.0
+garfield,bergen,garfield,bergen,composite_exact,1.0
+florham park,morris,florham park,morris,composite_exact,1.0
+lyndhurst,bergen,lyndhurst,bergen,composite_exact,1.0
+seaside heights,ocean,seaside heights,ocean,composite_exact,1.0
+neptune,monmouth,neptune,monmouth,composite_exact,1.0
+allamuchy,warren,allamuchy,warren,composite_exact,1.0
+deerfield,cumberland,deerfield,cumberland,composite_exact,1.0
+totowa,passaic,totowa,passaic,composite_exact,1.0
+elmwood park,bergen,elmwood park,bergen,composite_exact,1.0
+paramus,bergen,paramus,bergen,composite_exact,1.0
+montvale,bergen,montvale,bergen,composite_exact,1.0
+lindenwold,camden,lindenwold,camden,composite_exact,1.0
+cranford,union,cranford,union,composite_exact,1.0
+point pleasant,ocean,point pleasant,ocean,composite_exact,1.0
+asbury park cit,monmouth,asbury park,monmouth,fuzzy_municipality,0.7833333333333333
+metuchen,middlesex,metuchen,middlesex,composite_exact,1.0
+bernards,somerset,bernards,somerset,composite_exact,1.0
+mannington,salem,mannington,salem,composite_exact,1.0
+somers point,atlantic,somers point,atlantic,composite_exact,1.0
+denville,morris,denville,morris,composite_exact,1.0
+knowlton,warren,knowlton,warren,composite_exact,1.0
+belleville,essex,belleville,essex,composite_exact,1.0
+penns grove,salem,penns grove,salem,composite_exact,1.0
+clark,union,clark,union,composite_exact,1.0
+hackettstown,warren,hackettstown,warren,composite_exact,1.0
+pompton lakes,passaic,pompton lakes,passaic,composite_exact,1.0
+mendham,morris,mendham,morris,composite_exact,1.0
+matawan,monmouth,matawan,monmouth,composite_exact,1.0
+frankford,sussex,frankford,sussex,composite_exact,1.0
+chesterfield,burlington,chesterfield,burlington,composite_exact,1.0
+raritan,hunterdon,raritan,hunterdon,composite_exact,1.0
+waldwick,bergen,waldwick,bergen,composite_exact,1.0
+pitman,gloucester,pitman,gloucester,composite_exact,1.0
+south toms river bo,ocean,south toms river,ocean,fuzzy_municipality,0.8567857142857143
+glen gardner,hunterdon,glen gardner,hunterdon,composite_exact,1.0
+guttenberg,hudson,guttenberg,hudson,composite_exact,1.0
+wyckoff,bergen,wyckoff,bergen,composite_exact,1.0
+secaucus,hudson,secaucus,hudson,composite_exact,1.0
+keyport,monmouth,keyport,monmouth,composite_exact,1.0
+hampton,sussex,hampton,sussex,composite_exact,1.0
+dover,morris,dover,morris,composite_exact,1.0
+barrington,camden,barrington,camden,composite_exact,1.0
+downe,cumberland,downe,cumberland,composite_exact,1.0
+magnolia,camden,magnolia,camden,composite_exact,1.0
+woodlynne,camden,woodlynne,camden,composite_exact,1.0
+delaware,hunterdon,delaware,hunterdon,composite_exact,1.0
+mantua,gloucester,mantua,gloucester,composite_exact,1.0
+laurel springs,camden,laurel springs,camden,composite_exact,1.0
+princeton,mercer,princeton,mercer,composite_exact,1.0
+shrewsbury,monmouth,shrewsbury,monmouth,composite_exact,1.0
+hillsdale,bergen,hillsdale,bergen,composite_exact,1.0
+haddon,camden,haddon,camden,composite_exact,1.0
+leonia,bergen,leonia,bergen,composite_exact,1.0
+eatontown,monmouth,eatontown,monmouth,composite_exact,1.0
+haddon heights,camden,haddon heights,camden,composite_exact,1.0
+cliffside park,bergen,cliffside park,bergen,composite_exact,1.0
+chesilhurst,camden,chesilhurst,camden,composite_exact,1.0
+moorestown,burlington,moorestown,burlington,composite_exact,1.0
+national park,gloucester,national park,gloucester,composite_exact,1.0
+mount ephraim,camden,mount ephraim,camden,composite_exact,1.0
+brooklawn,camden,brooklawn,camden,composite_exact,1.0
+hoboken,hudson,hoboken,hudson,composite_exact,1.0
+fair lawn,bergen,fair lawn,bergen,composite_exact,1.0
+linwood,atlantic,linwood,atlantic,composite_exact,1.0
+westwood,bergen,westwood,bergen,composite_exact,1.0
+roselle park,union,roselle park,union,composite_exact,1.0
+elsinboro,salem,elsinboro,salem,composite_exact,1.0
+swedesboro,gloucester,swedesboro,gloucester,composite_exact,1.0
+new providence,union,new providence,union,composite_exact,1.0
+cape may,cape may,cape may,cape may,composite_exact,1.0
+avon by the sea,monmouth,avon by the sea,monmouth,composite_exact,1.0
+oceanport,monmouth,oceanport,monmouth,composite_exact,1.0
+buena,atlantic,buena,atlantic,composite_exact,1.0
+sea isle,cape may,sea isle,cape may,composite_exact,1.0
+green brook,somerset,green brook,somerset,composite_exact,1.0
+little silver,monmouth,little silver,monmouth,composite_exact,1.0
+oradell,bergen,oradell,bergen,composite_exact,1.0
+south amboy,middlesex,south amboy,middlesex,composite_exact,1.0
+belmar,monmouth,belmar,monmouth,composite_exact,1.0
+park ridge,bergen,park ridge,bergen,composite_exact,1.0
+milltown,middlesex,milltown,middlesex,composite_exact,1.0
+little ferry,bergen,little ferry,bergen,composite_exact,1.0
+wallington,bergen,wallington,bergen,composite_exact,1.0
+pine beach,ocean,pine beach,ocean,composite_exact,1.0
+barnegat light,ocean,barnegat light,ocean,composite_exact,1.0
+summit,union,summit,union,composite_exact,1.0
+oaklyn,camden,oaklyn,camden,composite_exact,1.0
+woodstown,salem,woodstown,salem,composite_exact,1.0
+montclair,essex,montclair,essex,composite_exact,1.0
+manasquan,monmouth,manasquan,monmouth,composite_exact,1.0
+south orange villag,essex,south orange,essex,fuzzy_municipality,0.7365591397849461
+stow creek,cumberland,stow creek,cumberland,composite_exact,1.0
+lake como,monmouth,lake como,monmouth,composite_exact,1.0
+plumsted,ocean,plumsted,ocean,composite_exact,1.0
+delran,burlington,delran,burlington,composite_exact,1.0
+branchburg,somerset,branchburg,somerset,composite_exact,1.0
+oxford,warren,oxford,warren,composite_exact,1.0
+wharton,morris,wharton,morris,composite_exact,1.0
+emerson,bergen,emerson,bergen,composite_exact,1.0
+englishtown,monmouth,englishtown,monmouth,composite_exact,1.0
+quinton,salem,quinton,salem,composite_exact,1.0
+avalon,cape may,avalon,cape may,composite_exact,1.0
+tabernacle,burlington,tabernacle,burlington,composite_exact,1.0
+audubon,camden,audubon,camden,composite_exact,1.0
+gibbsboro,camden,gibbsboro,camden,composite_exact,1.0
+east amwell,hunterdon,east amwell,hunterdon,composite_exact,1.0
+lebanon,hunterdon,lebanon,hunterdon,composite_exact,1.0
+collingswood,camden,collingswood,camden,composite_exact,1.0
+bloomsbury,hunterdon,bloomsbury,hunterdon,composite_exact,1.0
+bogota,bergen,bogota,bergen,composite_exact,1.0
+seaside park,ocean,seaside park,ocean,composite_exact,1.0
+norwood,bergen,norwood,bergen,composite_exact,1.0
+high bridge,hunterdon,high bridge,hunterdon,composite_exact,1.0
+glen rock,bergen,glen rock,bergen,composite_exact,1.0
+rumson,monmouth,rumson,monmouth,composite_exact,1.0
+maywood,bergen,maywood,bergen,composite_exact,1.0
+green,sussex,green,sussex,composite_exact,1.0
+far hills,somerset,far hills,somerset,composite_exact,1.0
+merchantville,camden,merchantville,camden,composite_exact,1.0
+cedar grove,essex,cedar grove,essex,composite_exact,1.0
+teterboro,bergen,teterboro,bergen,composite_exact,1.0
+atlantic highlands,monmouth,atlantic highlands,monmouth,composite_exact,1.0
+pequannock,morris,pequannock,morris,composite_exact,1.0
+morris plains,morris,morris plains,morris,composite_exact,1.0
+franklin lakes,bergen,franklin lakes,bergen,composite_exact,1.0
+fair haven,monmouth,fair haven,monmouth,composite_exact,1.0
+lincoln park bo,morris,lincoln park,morris,fuzzy_municipality,0.811111111111111
+somerdale,camden,somerdale,camden,composite_exact,1.0
+kenilworth,union,kenilworth,union,composite_exact,1.0
+spotswood,middlesex,spotswood,middlesex,composite_exact,1.0
+lakehurst,ocean,lakehurst,ocean,composite_exact,1.0
+ogdensburg,sussex,ogdensburg,sussex,composite_exact,1.0
+clementon,camden,clementon,camden,composite_exact,1.0
+allendale,bergen,allendale,bergen,composite_exact,1.0
+brielle,monmouth,brielle,monmouth,composite_exact,1.0
+holland,hunterdon,holland,hunterdon,composite_exact,1.0
+roosevelt,monmouth,roosevelt,monmouth,composite_exact,1.0
+fredon,sussex,fredon,sussex,composite_exact,1.0
+fanwood,union,fanwood,union,composite_exact,1.0
+middlesex,middlesex,middlesex,middlesex,composite_exact,1.0
+upper saddle river,bergen,upper saddle river,bergen,composite_exact,1.0
+bernardsville,somerset,bernardsville,somerset,composite_exact,1.0
+hasbrouck heights b,bergen,hasbrouck heights,bergen,fuzzy_municipality,0.8472222222222222
+mountain lakes,morris,mountain lakes,morris,composite_exact,1.0
+byram,sussex,byram,sussex,composite_exact,1.0
+bradley beach,monmouth,bradley beach,monmouth,composite_exact,1.0
+belvidere,warren,belvidere,warren,composite_exact,1.0
+stockton,hunterdon,stockton,hunterdon,composite_exact,1.0
+northfield,atlantic,northfield,atlantic,composite_exact,1.0
+liberty,warren,liberty,warren,composite_exact,1.0
+edgewater,bergen,edgewater,bergen,composite_exact,1.0
+river edge,bergen,river edge,bergen,composite_exact,1.0
+wildwood crest,cape may,wildwood crest,cape may,composite_exact,1.0
+independence,warren,independence,warren,composite_exact,1.0
+branchville,sussex,branchville,sussex,composite_exact,1.0
+bergenfield,bergen,bergenfield,bergen,composite_exact,1.0
+hanover,morris,hanover,morris,composite_exact,1.0
+woodland park,passaic,woodland park,passaic,composite_exact,1.0
+little falls,passaic,little falls,passaic,composite_exact,1.0
+chatham,morris,chatham,morris,composite_exact,1.0
+north haledon,passaic,north haledon,passaic,composite_exact,1.0
+sandyston,sussex,sandyston,sussex,composite_exact,1.0
+tavistock,camden,tavistock,camden,composite_exact,1.0
+maplewood,essex,maplewood,essex,composite_exact,1.0
+east newark,hudson,east newark,hudson,composite_exact,1.0
+alpha,warren,alpha,warren,composite_exact,1.0
+dumont,bergen,dumont,bergen,composite_exact,1.0
+pennington,mercer,pennington,mercer,composite_exact,1.0
+sea girt,monmouth,sea girt,monmouth,composite_exact,1.0
+lower alloways cree,salem,lower alloways creek,salem,fuzzy_municipality,0.8083333333333333
+south river,middlesex,south river,middlesex,composite_exact,1.0
+harvey cedars,ocean,harvey cedars,ocean,composite_exact,1.0
+madison,morris,madison,morris,composite_exact,1.0
+alexandria,hunterdon,alexandria,hunterdon,composite_exact,1.0
+highland park,middlesex,highland park,middlesex,composite_exact,1.0
+long beach,ocean,long beach,ocean,composite_exact,1.0
+flemington,hunterdon,flemington,hunterdon,composite_exact,1.0
+ship bottom,ocean,ship bottom,ocean,composite_exact,1.0
+boonton,morris,boonton,morris,composite_exact,1.0
+salem,salem,salem,salem,composite_exact,1.0
+riverton,burlington,riverton,burlington,composite_exact,1.0
+walpack,sussex,walpack,sussex,composite_exact,1.0
+sea bright,monmouth,sea bright,monmouth,composite_exact,1.0
+butler,morris,butler,morris,composite_exact,1.0
+wood ridge,bergen,wood ridge,bergen,composite_exact,1.0
+demarest,bergen,demarest,bergen,composite_exact,1.0
+essex fells,essex,essex fells,essex,composite_exact,1.0
+beach haven,ocean,beach haven,ocean,composite_exact,1.0
+northvale,bergen,northvale,bergen,composite_exact,1.0
+phillipsburg to,warren,phillipsburg,warren,fuzzy_municipality,0.7527777777777778
+glen ridge,essex,glen ridge,essex,composite_exact,1.0
+spring lake heights,monmouth,spring lake heights,monmouth,composite_exact,1.0
+paulsboro,gloucester,paulsboro,gloucester,composite_exact,1.0
+hopatcong,sussex,hopatcong,sussex,composite_exact,1.0
+west cape may,cape may,west cape may,cape may,composite_exact,1.0
+sussex,sussex,sussex,sussex,composite_exact,1.0
+riverside,burlington,riverside,burlington,composite_exact,1.0
+margate,atlantic,margate,atlantic,composite_exact,1.0
+haworth,bergen,haworth,bergen,composite_exact,1.0
+woodbury heights bo,gloucester,woodbury heights,gloucester,fuzzy_municipality,0.8276190476190476
+haddonfield,camden,haddonfield,camden,composite_exact,1.0
+lavallette,ocean,lavallette,ocean,composite_exact,1.0
+garwood,union,garwood,union,composite_exact,1.0
+brigantine,atlantic,brigantine,atlantic,composite_exact,1.0
+fieldsboro,burlington,fieldsboro,burlington,composite_exact,1.0
+rochelle park,bergen,rochelle park,bergen,composite_exact,1.0
+milford,hunterdon,milford,hunterdon,composite_exact,1.0
+stone harbor,cape may,stone harbor,cape may,composite_exact,1.0
+hamburg,sussex,hamburg,sussex,composite_exact,1.0
+prospect park,passaic,prospect park,passaic,composite_exact,1.0
+union beach,monmouth,union beach,monmouth,composite_exact,1.0
+midland park,bergen,midland park,bergen,composite_exact,1.0
+allentown,monmouth,allentown,monmouth,composite_exact,1.0
+medford lakes,burlington,medford lakes,burlington,composite_exact,1.0
+audubon park,camden,audubon park,camden,composite_exact,1.0
+hightstown,mercer,hightstown,mercer,composite_exact,1.0
+wenonah,gloucester,wenonah,gloucester,composite_exact,1.0
+netcong,morris,netcong,morris,composite_exact,1.0
